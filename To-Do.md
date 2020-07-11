@@ -5,15 +5,18 @@ A To-do List for our project (just to keep track of what functionality is not im
   - [x] ~~Authentication and session management, middleware, utils~~
   - [x] ~~Login, register forms, components~~
   - [ ] Logout redirect - After clicking logout button, redirect to landingPage, instead stays on same page
+  - [ ] User profile image - update schema, setup Amazon S3, multer for image upload
 * Lists
   - [x] ~~List model and database connection~~
   - [x] ~~Server routes (add, edit, delete)~~
   - [ ] Client routes (edit, delete), ~~pages~~, components (add new list rem.), ~~populated with DB~~
+  - [ ] List cover image - ~~update schema~~, setup Amazon S3, multer for image upload
 * Products
   - [x] ~~Product model and database connection~~
   - [x] ~~Server routes (add, delete)~~
   - [x] ~~Private route redirect and global context state~~
   - [ ] Client routes (~~add~~, delete), ~~pages~~, components (add new product drop-down rem.), populated with DB
+  - [ ] Product image - update schema, store scraped image url in DB
 * Price Watcher (Cron job)
   - [x] ~~Get array of product urls from DB~~
   - [x] ~~Async scraper problem, replace log with DB price update~~
