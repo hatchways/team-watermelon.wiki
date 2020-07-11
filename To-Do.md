@@ -16,7 +16,7 @@ A To-do List for our project (just to keep track of what functionality is not im
   - [ ] Client routes (~~add~~, delete), ~~pages~~, components (add new product drop-down rem.), populated with DB
 * Price Watcher (Cron job)
   - [x] ~~Get array of product urls from DB~~
-  - [x] Async scraper problem, replace log with DB price update
+  - [x] ~~Async scraper problem, replace log with DB price update~~
 * Friends
   - [ ] Search friends
   - [ ] Add friends
