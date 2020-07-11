@@ -13,10 +13,10 @@ A To-do List for our project (just to keep track of what functionality is not im
   - [x] ~~Product model and database connection~~
   - [x] ~~Server routes (add, delete)~~
   - [x] ~~Private route redirect and global context state~~
-  - [ ] Client routes (add, delete), ~~pages~~, components (add new product drop-down rem.), populated with DB
+  - [ ] Client routes (~~add~~, delete), ~~pages~~, components (add new product drop-down rem.), populated with DB
 * Price Watcher (Cron job)
   - [x] ~~Get array of product urls from DB~~
-  - [ ] Async scraper problem, replace log with DB price update
+  - [x] Async scraper problem, replace log with DB price update
 * Friends
   - [ ] Search friends
   - [ ] Add friends
