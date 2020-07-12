@@ -4,7 +4,7 @@ A To-do List for our project (just to keep track of what functionality is not im
   - [x] ~~User model and database connection~~
   - [x] ~~Authentication and session management, middleware, utils~~
   - [x] ~~Login, register forms, components~~
-  - [ ] Logout redirect - After clicking logout button, redirect to landingPage, instead stays on same page
+  - [x] Logout redirect - After clicking logout button, redirect to landingPage, instead stays on same page
   - [ ] User profile image - update schema, setup Amazon S3, multer for image upload
 * Lists
   - [x] ~~List model and database connection~~
