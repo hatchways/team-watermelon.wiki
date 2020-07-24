@@ -6,7 +6,7 @@ A To-do List for our project (just to keep track of what functionality is not im
   - [x] ~~Login, register forms, components~~
   - [x] ~~Logout redirect - After clicking logout button, redirect to landingPage, instead stays on same page~~
   - [x] ~~User profile image - update schema, setup Amazon S3, multer for image upload~~
-  - [ ] Profile Page - Edit username and password page
+  - [x] ~~Profile Page - Edit username and password page~~
 * Lists
   - [x] ~~List model and database connection~~
   - [x] ~~Server routes (add, edit, delete)~~
@@ -27,15 +27,18 @@ A To-do List for our project (just to keep track of what functionality is not im
 * Price Watcher (Cron job)
   - [x] ~~Get array of product urls from DB~~
   - [x] ~~Async scraper problem, replace log with DB price update~~
+  - [x] ~~Make cron job more dynamic calculate time acc. to number of products~~
 * Friends
   - [x] ~~Follow friends~~
   - [x] ~~Unfollow friends~~
 * Notifications
   - [x] ~~Send notification of price change with separate page~~
-  - [ ] Send notification of friends following
+  - [x] ~~Send notification of friends following~~
+  - [ ] Send notification if friend adds a new product
 * Scaling Features
   - [ ] Fetch users in search bar async BE as user types
   - [ ] FE lists and products pagination (infinite scroll)
+  - [x] ~~Notifications page infinite scroll~~
   - [ ] Smarter friends suggestions
 * Future
   - [ ] Private lists which won't be displayed in public user urls
